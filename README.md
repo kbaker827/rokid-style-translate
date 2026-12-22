@@ -1,5 +1,7 @@
 # rokid-style-translate
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Real-time voice translation for the **Rokid AI Glasses** (YodaOS / Android 12).
 
 The app runs standalone on the glasses — no phone or companion app required.
